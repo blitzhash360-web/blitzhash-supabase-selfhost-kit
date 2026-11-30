@@ -1,0 +1,9 @@
+---
+description: BlitzHash Self-Host Supabase Kit — how an agent integrates it end to end, or works on this repo
+alwaysApply: true
+---
+
+Read and follow AGENTS.md at the repo root (@AGENTS.md). It holds the full procedure.
+
+- Integrating BlitzHash Self-Host Supabase Kit into a project: do every numbered step of the integration procedure in AGENTS.md and tick its Definition of done. Do not stop after setup: pass doctor, wire the app via env vars (no secrets in browser code), take a first backup, report day-2 commands.
+- Working on this repo: `npm test` and `make shellcheck`.
