@@ -1,0 +1,9 @@
+# BlitzHash Self-Host Supabase Kit
+
+> One-command self-hosted Supabase using the official Docker setup (fetched at a pinned tag) plus an Edge Functions admin UI, health dashboards (Glances, Dozzle), backup/restore CLI and AI IDE rules. Not affiliated with Supabase.
+
+An AI agent asked to set this up should follow AGENTS.md: check Docker/Compose v2, clone, `./setup.sh -y [--public-url URL]`, `./bin/blitzhash-supabase doctor`, wire the app via env vars (publishable/anon key only in browser code), take a first backup, report. Never print or commit generated secrets.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-supabase-selfhost-kit/blob/main/AGENTS.md): setup + app wiring procedure, safety rules, Definition of done
+- [docs/PRODUCTION.md](https://github.com/blitzhash360-web/blitzhash-supabase-selfhost-kit/blob/main/docs/PRODUCTION.md): exposing it safely
+- [docs/FUNCTIONS-ADMIN.md](https://github.com/blitzhash360-web/blitzhash-supabase-selfhost-kit/blob/main/docs/FUNCTIONS-ADMIN.md): Edge Functions admin UI
