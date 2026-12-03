@@ -134,7 +134,7 @@ These scripts get the basics right. A production setup for a real business also 
 - **Upgrade runbooks** for upstream self-hosted pins and one-way migrations  
 - **Cost tuning** (right-size VMs, drop unused services, egress)  
 
-Want a senior team to look at yours? Get a free assessment at **[blitzhash.com](https://blitzhash.com)**.
+Want a senior team to look at yours? Book a 15-minute launch review at **[blitzhash.com/check](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-supabase-selfhost-kit)**.
 
 See also [docs/PRODUCTION.md](docs/PRODUCTION.md) (Caddy/HTTPS, firewall tips, SMTP).
 
